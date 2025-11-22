@@ -1,0 +1,10 @@
+
+@namespace("org.example")
+protocol PersonProtocol {
+
+  /** Registro Principal: Persona */
+  record Person {
+    string name;
+    union { null, decimal(6,2) } amount = null;
+  }
+}
